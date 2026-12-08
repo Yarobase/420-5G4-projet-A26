@@ -23,11 +23,8 @@ weight = 2
 
 ## 4. Explications détaillées sur la gestion de la mémoire dans un CPU
 * ### Hiérarchie mémoire et principe de localité
-* ### Mémoire virtuelle, pagination et MMU
-* ### TLB (Translation Lookaside Buffer)
 * ### Fonctionnement des caches et politiques d'écriture
-* ### Cohérence des caches et accès mémoire en multiprocesseur
-* ### Contrôleur mémoire et horloge (Memory Controller + PLL)
+* ### Cohérence des caches et accès mémoire en multiprocesseur (facultatif)
 
 ## 5. Explications et instructions sur l'atelier
 * ### Objectifs et préparation de l'atelier

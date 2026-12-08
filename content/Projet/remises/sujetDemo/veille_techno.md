@@ -19,14 +19,12 @@ Maintenir un contenu de cours actuel sur l'architecture des processeurs (avec un
 
 Avant d'intégrer une information dans les notes de cours, chaque source est vérifiée pour distinguer une explication pédagogique fidèle d'une simplification ou d'une extrapolation :
 
-* **Simulateur RISC-V (Hackster.io — *Ripes RISC-V Simulator*) :** `https://www.hackster.io/patrick-fitzgerald2/ripes-risc-v-simulator-9c8a51` — Utile pour visualiser le chemin de données (*datapath*), les registres et l'exécution d'instructions ; à croiser avec la documentation du projet ou la spécification RISC-V pour les détails d'ISA.
+* **Simulateur RISC-V (Hackster.io — *Ripes RISC-V Simulator*) :** `https://www.hackster.io/patrick-fitzgerald2/ripes-risc-v-simulator-9c8a51` — Utile pour visualiser le chemin de données, les registres et l'exécution d'instructions ; à croiser avec la documentation du projet ou la spécification RISC-V pour les détails d'ISA.
 * **Architecture CPU :** `https://youtu.be/GtVDTp826DE?si=Vw5M_fxJIhLpYhKp`
 * **Fonctionnement CPU :** `https://youtu.be/Fs9WVyb2Ols?si=dlzDR-OrXCfXinca`
 * **Fonctionnement mémoire (registres) :** `https://youtu.be/N_42ZemuYyk?si=EkR4aBFw45x3H9Pg`
 * **Fonctionnement mémoire (cache) :** `https://youtu.be/yi0FhRqDJfo?si=t3Kk1TPi1NxIlXpk` et `https://youtu.be/trbdlM2UO8Y?si=Hc4-8pIlVyyCpUNW`
 * **Cœurs et threads CPU :** `https://youtu.be/z80inke28CM?si=uitxdkVaLXlZa0U2`
-
-**Critères d'audit appliqués :** vérifier que les analogies vidéo (ex. rapidité des registres ou du cache) ne laissent pas croire que les caches sont infinis ou que les *threads* doublent toujours la puissance de calcul, et recouper les termes techniques avec des références écrites.
 
 ## Comparaison méthodologique
 
